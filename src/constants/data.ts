@@ -11,6 +11,24 @@ import {
     RiTwitterXFill,
 } from "@remixicon/react";
 
+import icon1 from '../assets/images/icon-1.svg'
+import icon2 from '../assets/images/icon-2.svg'
+import icon3 from '../assets/images/icon-3.svg'
+import icon4 from '../assets/images/icon-4.svg'
+import icon5 from '../assets/images/icon-5.svg'
+import icon6 from '../assets/images/icon-6.svg'
+import icon7 from '../assets/images/icon-7.svg'
+import icon8 from '../assets/images/icon-8.svg'
+import icon9 from '../assets/images/icon-9.svg'
+import icon10 from '../assets/images/icon-10.svg'
+import icon11 from '../assets/images/icon-11.png'
+import icon12 from '../assets/images/icon-12.svg'
+import icon13 from '../assets/images/icon-13.svg'
+import icon14 from '../assets/images/icon-14.svg'
+import icon15 from '../assets/images/icon-15.svg'
+import icon16 from '../assets/images/icon-16.svg'
+import icon17 from '../assets/images/icon-17.svg'
+
 export const socialLink = [
     {
         id: 1,
@@ -53,7 +71,13 @@ export const navItems = [
     },
 ];
 
-export const heroItems = [
+type HeroItem = {
+    id: number
+    subtitle: string
+    text: string
+    icon: any
+}
+export const heroItems: HeroItem[] = [
     {
         id: 1,
         icon: RiCodeFill,
@@ -74,7 +98,14 @@ export const heroItems = [
     },
 ];
 
-export const heroBtns = [
+
+type HeroBtn = {
+    id: number
+    icon: any
+    label: string
+}
+
+export const heroBtns: HeroBtn[] = [
     {
         id: 1,
         icon: RiEyeLine,
@@ -92,97 +123,108 @@ export const heroBtns = [
     },
 ];
 
-export const aboutItems = [
+type AboutItem = {
+    id: number
+    icon: string
+    label: string
+}
+export const aboutItems: AboutItem[] = [
     {
         id: 1,
-        icon: "/images/icon-1.svg",
+        icon: icon1,
         label: "React",
     },
     {
         id: 2,
-        icon: "/images/icon-2.svg",
+        icon: icon2,
         label: "Next.js",
     },
     {
         id: 3,
-        icon: "/images/icon-3.svg",
+        icon: icon3,
         label: "JavaScript",
     },
     {
         id: 4,
-        icon: "/images/icon-4.svg",
+        icon: icon4,
         label: "TypeScript",
     },
     {
         id: 5,
-        icon: "/images/icon-5.svg",
+        icon: icon5,
         label: "Redux",
     },
     {
         id: 6,
-        icon: "/images/icon-6.svg",
+        icon: icon6,
         label: "Tailwind",
     },
     {
         id: 7,
-        icon: "/images/icon-7.svg",
+        icon: icon7,
         label: "Vue",
     },
     {
         id: 8,
-        icon: "/images/icon-8.svg",
+        icon: icon8,
         label: "Astro",
     },
     {
         id: 9,
-        icon: "/images/icon-9.svg",
+        icon: icon9,
         label: "Nuxt",
     },
     {
         id: 10,
-        icon: "/images/icon-10.svg",
+        icon: icon10,
         label: "Node",
     },
     {
         id: 11,
-        icon: "/images/icon-11.png",
+        icon: icon11,
         label: "Supabase",
     },
     {
         id: 12,
-        icon: "/images/icon-12.svg",
+        icon: icon12,
         label: "Vite",
     },
 
     {
         id: 13,
-        icon: "/images/icon-13.svg",
+        icon: icon13,
         label: "Docker",
     },
     {
         id: 14,
-        icon: "/images/icon-14.svg",
+        icon: icon14,
         label: "Github",
     },
 
     {
         id: 15,
-        icon: "/images/icon-15.svg",
+        icon: icon15,
         label: "Sanity",
     },
     {
         id: 16,
-        icon: "/images/icon-16.svg",
+        icon: icon16,
         label: "Python",
     },
     {
         id: 17,
-        icon: "/images/icon-17.svg",
+        icon: icon17,
         label: "Figma",
     },
 ];
 
-export const timelineItems = [
+type TimeLineItem = {
+    id: number
+    title: string
+    list: string[]
+    time: string
+}
+export const timelineItems: TimeLineItem[] = [
     {
         id: 1,
         title: "Lead Front-end Engineer",
@@ -215,10 +257,25 @@ export const timelineItems = [
     },
 ];
 
-export const projectsItems = [
+
+type ProjectsItem = {
+    id: number
+    img: string
+    title: string
+    text: string
+    tags: string[]
+    link: string
+}
+import portfolio1 from '../assets/images/portfolio-1.png'
+import portfolio2 from '../assets/images/portfolio-2.png'
+import portfolio3 from '../assets/images/portfolio-3.png'
+import portfolio4 from '../assets/images/portfolio-4.png'
+import portfolio5 from '../assets/images/portfolio-5.png'
+
+export const projectsItems: ProjectsItem[] = [
     {
         id: 1,
-        img: "/images/portfolio-1.png",
+        img: portfolio1,
         title: "E-Commerce Platform",
         text: "A full-featured online shopping platform with payment integration, inventory management, and real-time order tracking.",
         tags: ["React", "Node.js", "MongoDB"],
@@ -226,7 +283,7 @@ export const projectsItems = [
     },
     {
         id: 2,
-        img: "/images/portfolio-2.png",
+        img: portfolio2,
         title: "Glamping Destinations Finder",
         text: "Interactive travel platform for discovering unique glamping locations with booking system, reviews, and interactive maps.",
         tags: ["Next.js", "Mapbox", "Stripe"],
@@ -234,7 +291,7 @@ export const projectsItems = [
     },
     {
         id: 3,
-        img: "/images/portfolio-3.png",
+        img: portfolio3,
         title: "Creative Agency Website",
         text: "Modern agency portfolio with stunning animations, case studies showcase, and seamless contact integration.",
         tags: ["React", "Framer Motion", "Tailwind"],
@@ -242,7 +299,7 @@ export const projectsItems = [
     },
     {
         id: 4,
-        img: "/images/portfolio-4.png",
+        img: portfolio4,
         title: "Healthcare Management System",
         text: "Comprehensive medical platform for patient records, appointment scheduling, telemedicine, and health analytics.",
         tags: ["React", "TypeScript", "PostgreSQL"],
@@ -250,7 +307,7 @@ export const projectsItems = [
     },
     {
         id: 5,
-        img: "/images/portfolio-5.png",
+        img: portfolio5,
         title: "Restaurant Ordering Platform",
         text: "Full-service restaurant website with online ordering, table reservations, menu management, and delivery tracking.",
         tags: ["Vue.js", "Firebase", "Stripe"],
