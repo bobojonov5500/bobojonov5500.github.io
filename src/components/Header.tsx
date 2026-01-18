@@ -1,13 +1,13 @@
-import { RiCloseLine, RiMenuLine, RiMoonLine, RiSunLine } from '@remixicon/react'
+import { RiCloseLine, RiMenuLine } from '@remixicon/react'
 import { navItems, socialLink } from '../constants/data'
 import { useState } from 'react'
+import { ToggleTheme } from './ToggleTheme'
 
 export const Header = () => {
-    const [isDark, setisDark] = useState(false)
     const [isOpen, setisOpen] = useState(false)
 
     const handleMobileLinkClick = () => {
-        setisOpen(!isOpen) 
+        setisOpen(!isOpen)
     }
     return (
         <header>
@@ -17,7 +17,7 @@ export const Header = () => {
                     {/* social media links */}
                     <div className='flex  gap-2 '>
                         {socialLink.map((item) => (
-                            <a href="">{<item.icon />}</a>
+                            <a key={item.id} href="">{<item.icon />}</a>
                         ))}
                     </div>
 
@@ -25,7 +25,7 @@ export const Header = () => {
                     {
 
 
-                        <ul className={`absolute space-y-1  transition-all duration-200  ease-in-out transform origin-top-right bg-[#E4E4E6]  sm:hidden  rounded-xl px-4 py-2 text-[20px]   right-[16px]  top-[10%] ${!isOpen
+                        <ul className={`absolute space-y-1  transition-all duration-200  ease-in-out transform origin-top-right bg-[#E4E4E6]  sm:hidden  rounded-xl px-4 py-2 text-[20px]   right-[16px]  top-[10%] ${isOpen
                             ? 'opacity-100 scale-100 translate-y-0 visible'
                             : 'opacity-0 scale-85 -translate-y-2 invisible pointer-events-none'}
                     `}>
@@ -45,14 +45,10 @@ export const Header = () => {
 
 
                     <div className='flex items-center gap-2'>
-                        {isDark ? <button className='cursor-pointer' onClick={() => setisDark(!isDark)}>
 
-                            <RiMoonLine className='cursor-pointer' />
-                        </button > : <button className='cursor-pointer' onClick={() => setisDark(!isDark)}>
-                            <RiSunLine />
-                        </button>}
+                        <ToggleTheme />
                         {
-                            isOpen ? <button className='sm:hidden' onClick={handleMobileLinkClick}><RiMenuLine /></button> : <button className='sm:hidden' onClick={handleMobileLinkClick}><RiCloseLine /></button>
+                            !isOpen ? <button className='sm:hidden' onClick={handleMobileLinkClick}><RiMenuLine /></button> : <button className='sm:hidden' onClick={handleMobileLinkClick}><RiCloseLine /></button>
                         }
 
 
