@@ -11,13 +11,13 @@ export const Hero = () => {
 
                 <div className="w-full flex flex-col sm:flex-row  items-center justify-center ">
                     <div className="sm:w-1/2  w-full">
-                        <p className="text-emerald-600 dark:text-emerald-600 font-medium text-xl">Hi, I'm Madison Brown
+                        <p className="text-emerald-600 dark:text-emerald-600 font-medium text-xl">Hi, I'm Asad Bobojonov
                         </p>
                         <h2 className="sm:text-4xl my-3 text-[25px]">
                             Full Stack Developer & Creative Problem Solver
                         </h2>
                         <p className="sm:text-[18px] text-[15px]">
-                            Passionate full stack developer with 8+ years of experience building scalable web applications.
+                            Passionate full stack developer with 2+ years of experience building scalable web applications.
 
                         </p>
                     </div>
