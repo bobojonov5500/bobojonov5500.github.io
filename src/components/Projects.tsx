@@ -32,17 +32,17 @@ export const Projects = () => {
                                 </div>
                                 <div className="flex hover:bg-black/60 transition opacity-0 hover:opacity-100  absolute inset-0 items-center  justify-center gap-4">
                                     <a href="http://github.com" target="_blank">
-                                        <RiGithubLine className="bg-emerald-600 size-10 rounded-full p-2" />
+                                        <RiGithubLine className="bg-zinc-700 text-white hover:bg-zinc-900 transition size-10 rounded-full p-2" />
                                     </a>
                                     <a href="http://  " target="_blank">
-                                        <RiExternalLinkFill className="bg-emerald-600 size-10 rounded-full p-2" />
+                                        <RiExternalLinkFill className="bg-emerald-600 text-white  hover:bg-emerald-900 transition size-10 rounded-full p-2" />
                                     </a>
                                 </div>
                             </div>
 
 
-                            <div className="p-5">
-                                <h2 className="text-lg font-semibold mb-2">{item.title}</h2>
+                            <div className="p-4">
+                                <h2 className="text-lg leading-normal font-semibold">{item.title}</h2>
 
                                 <p className="max-h-[50px] overflow-hidden transition-all duration-500 ease-in-out hover:max-h-[200px]">
                                     {item.text}

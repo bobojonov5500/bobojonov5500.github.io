@@ -315,7 +315,15 @@ export const projectsItems: ProjectsItem[] = [
     },
 ];
 
-export const testimonialsItems = [
+
+type testimonialsItem = {
+
+    id: number,
+    text: string
+    name: string
+}
+
+export const testimonialsItems: testimonialsItem[] = [
     {
         id: 1,
         text: "amet consectetur orem ipsum dolor sit adipisicing elit. Quidem fugit facilis cum voluptates.",
@@ -333,7 +341,13 @@ export const testimonialsItems = [
     },
 ];
 
-export const statsItems = [
+type statsItem = {
+    id: number
+    value: string
+    text: string
+}
+
+export const statsItems:statsItem[] = [
     {
         id: 1,
         value: "300+",
