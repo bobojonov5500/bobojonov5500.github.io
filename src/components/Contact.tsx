@@ -1,4 +1,5 @@
-import { RiGithubFill, RiLinkedinBoxFill, RiStackOverflowFill, RiTwitterXFill } from "@remixicon/react"
+import { RiGithubFill, RiLinkedinBoxFill, RiMailFill, RiTelegramFill, } from "@remixicon/react"
+import { SiLeetcode } from "react-icons/si"
 
 export const Contact = () => {
     return (
@@ -16,10 +17,11 @@ export const Contact = () => {
                         </p>
 
                         <ul className="flex items-center gap-2">
-                            <li><a  className="hover:text-emerald-600 transition  "   href="http://" target="_blank" rel="noopener noreferrer"><RiGithubFill /></a></li>
-                            <li><a className="hover:text-emerald-600  transition "   href="http://" target="_blank" rel="noopener noreferrer"><RiLinkedinBoxFill /></a></li>
-                            <li><a className="hover:text-emerald-600 transition "  href="http://" target="_blank" rel="noopener noreferrer"><RiTwitterXFill /></a></li>
-                            <li><a className="hover:text-emerald-600 transition " href="http://" target="_blank" rel="noopener noreferrer"><RiStackOverflowFill /></a></li>
+                            <li><a className="hover:text-emerald-600 transition  " href="https://github.com/bobojonov5500" target="_blank" rel="noopener noreferrer"><RiGithubFill /></a></li>
+                            <li><a className="hover:text-emerald-600  transition " href="https://www.linkedin.com/in/asad-bobojonov-3686a0365/" target="_blank" rel="noopener noreferrer"><RiLinkedinBoxFill /></a></li>
+                            <li><a className="hover:text-emerald-600 transition " href="https://t.me/bobojonov_5500_1" target="_blank" rel="noopener noreferrer"><RiTelegramFill /></a></li>
+                            <li><a className="hover:text-emerald-600 transition " href="https://leetcode.com/u/bobojonov5500/" target="_blank" rel="noopener noreferrer"><SiLeetcode /></a></li>
+                            <li><a className="hover:text-emerald-600 transition " href="mailto:bobojonov4664304@gmail.com?subject=Hello&body=How%20are%20you?" target="_blank" rel="noopener noreferrer"><RiMailFill /></a></li>
                         </ul>
                     </div>
 

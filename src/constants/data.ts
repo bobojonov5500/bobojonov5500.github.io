@@ -7,8 +7,8 @@ import {
     RiGlobalLine,
     RiLinkedinBoxFill,
     RiMailLine,
-    RiStackOverflowFill,
-    RiTwitterXFill,
+    RiMailFill,
+    RiTelegramFill
 } from "@remixicon/react";
 
 import icon1 from '../assets/images/icon-1.svg'
@@ -29,22 +29,34 @@ import icon15 from '../assets/images/icon-15.svg'
 import icon16 from '../assets/images/icon-16.svg'
 import icon17 from '../assets/images/icon-17.svg'
 
-export const socialLink = [
+type socialLink = {
+    id: number
+    icon: any
+    link: string
+}
+
+export const socialLink: socialLink[] = [
     {
         id: 1,
         icon: RiGithubFill,
+        link: 'https://github.com/bobojonov5500'
     },
     {
         id: 2,
         icon: RiLinkedinBoxFill,
+        link: "https://www.linkedin.com/in/asad-bobojonov-3686a0365/"
     },
     {
         id: 3,
-        icon: RiTwitterXFill,
+        icon: RiTelegramFill,
+        link: "https://t.me/bobojonov_5500_1"
+
     },
     {
         id: 4,
-        icon: RiStackOverflowFill,
+        icon: RiMailFill,
+        link: "mailto:bobojonov4664304@gmail.com?subject=Hello&body=How%20are%20you?"
+
     },
 ];
 
@@ -103,6 +115,7 @@ type HeroBtn = {
     id: number
     icon: any
     label: string
+    link: string
 }
 
 export const heroBtns: HeroBtn[] = [
@@ -110,16 +123,19 @@ export const heroBtns: HeroBtn[] = [
         id: 1,
         icon: RiEyeLine,
         label: "View My Work",
+        link: "#projects"
     },
     {
         id: 2,
         icon: RiMailLine,
         label: "Get In Touch",
+        link: "#contact"
     },
     {
         id: 3,
         icon: RiDownloadLine,
         label: "Download Resume",
+        link: ""
     },
 ];
 
@@ -347,7 +363,7 @@ type statsItem = {
     text: string
 }
 
-export const statsItems:statsItem[] = [
+export const statsItems: statsItem[] = [
     {
         id: 1,
         value: "300+",

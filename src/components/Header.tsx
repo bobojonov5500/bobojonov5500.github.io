@@ -62,7 +62,7 @@ export const Header = () => {
                     {/* social media links */}
                     <div className='flex  gap-2 '>
                         {socialLink.map((item) => (
-                            <a className='hover:text-emerald-600 transition' key={item.id} href="">{<item.icon />}</a>
+                            <a className='hover:text-emerald-600 transition' key={item.id} href={item.link}>{<item.icon />}</a>
                         ))}
                     </div>
 

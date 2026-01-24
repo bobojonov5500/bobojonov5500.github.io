@@ -46,6 +46,9 @@ export const Hero = () => {
                 <div className="flex gap-4 select-none flex-wrap">
                     {heroBtns.map((item) => (
                         <button
+                            onClick={() => {
+                                window.location.href = `${item.link}`
+                            }}
                             key={item.id}
                             className="
       w-full   sm:w-fit                    
