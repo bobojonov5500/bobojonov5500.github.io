@@ -134,8 +134,8 @@ export const heroBtns: HeroBtn[] = [
     {
         id: 3,
         icon: RiDownloadLine,
-        label: "Download Resume",
-        link: ""
+        label: "See Resume",
+        link: "https://drive.google.com/file/d/1yJbTAIdo8zAFyVWGnENH8Gf2WPjwMxVU/view"
     },
 ];
 
