@@ -7,7 +7,13 @@ export const Header = () => {
     const [isOpen, setisOpen] = useState(false)
     const [theme, setTheme] = useState<"dark" | "light">("dark")
     const menuRef = useRef<HTMLUListElement | null>(null)
+    const [IsActive, setIsActive] = useState<number>()
 
+
+
+    const handleLinkClick = (id: number) => {
+        setIsActive(id)
+    }
 
     //open mobile menu
     const handleMobileLinkClick = () => {
@@ -70,7 +76,7 @@ export const Header = () => {
                     `}>
                             {navItems.map((item) => (
                                 <li key={item.id}>
-                                    <a className='font-medium duration-200 hover:text-emerald-600 transition-colors' href={item.href}>{item.label}</a>
+                                    <a onClick={() => handleLinkClick(item.id)} className={`font-medium duration-200 hover:text-emerald-600 transition-colors ${IsActive === item.id ? 'text-emerald-600' : ""}`} href={item.href}>{item.label}</a>
                                 </li>
                             ))}
                         </ul>
@@ -78,7 +84,9 @@ export const Header = () => {
 
                     <ul className='space-x-5 hidden sm:flex'>
                         {navItems.map((item) => (
-                            <li key={item.id}><a className='hover:text-emerald-600 transition-colors  font-medium' href={item.href}>{item.label}</a></li>
+                            <li key={item.id}><a onClick={() => handleLinkClick(item.id)} className={`hover:text-emerald-600 transition-colors font-medium
+                                ${IsActive === item.id ? "text-emerald-600" : ""}
+                              `} href={item.href}>{item.label}</a></li>
                         ))}
                     </ul>
 
@@ -95,6 +103,6 @@ export const Header = () => {
 
                 </div>
             </div>
-        </header>
+        </header >
     )
 }
