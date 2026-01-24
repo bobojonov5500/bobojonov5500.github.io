@@ -34,7 +34,7 @@ export const Header = () => {
         return () => document.removeEventListener('mousedown', handleClickOutside)
     }, [])
 
-    
+
     // resize event
     useEffect(() => {
         const handleResize = () => {
@@ -56,7 +56,7 @@ export const Header = () => {
                     {/* social media links */}
                     <div className='flex  gap-2 '>
                         {socialLink.map((item) => (
-                            <a key={item.id} href="">{<item.icon />}</a>
+                            <a className='hover:text-emerald-600 transition' key={item.id} href="">{<item.icon />}</a>
                         ))}
                     </div>
 
@@ -76,7 +76,7 @@ export const Header = () => {
                         </ul>
                     }
 
-                    <ul className='gap-3  hidden sm:flex'>
+                    <ul className='space-x-5 hidden sm:flex'>
                         {navItems.map((item) => (
                             <li key={item.id}><a className='hover:text-emerald-600 transition-colors  font-medium' href={item.href}>{item.label}</a></li>
                         ))}

@@ -17,11 +17,11 @@ export const Feedback = () => {
     const onPointerMove = (value: number, index: number) => console.log(value, index)
     return (
 
-        <section className="my-4">
-            <div className="container">
+        <section >
+            <div className="container my-20">
 
-                <div className="my-7">
-                    <h3>Testimonials</h3>
+                <div className="my-10 space-y-3">
+                    <h3 className="text-2xl">Testimonials</h3>
                     <p>
                         Real feedback from real projects.
                     </p>
@@ -29,7 +29,7 @@ export const Feedback = () => {
                 </div>
 
                 {/* cards */}
-                <div className="grid select-none   grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+                <div className="grid select-none  grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
                     {
                         testimonialsItems.map((item) => (
                             <div className="bg-zinc-100/80 border transition-transform duration-300 hover:scale-[1.03] hover:shadow-xl dark:bg-zinc-900 dark:border-zinc-800  border-zinc-200 flex flex-col justify-between gap-7 p-6 rounded-[10px]" key={item.id}>
@@ -55,7 +55,7 @@ export const Feedback = () => {
 
 
 
-                <div className="flex items-center my-12 justify-between  max-w-[95%] sm:max-w-[80%] mx-auto ">
+                <div className="flex items-center my-12 justify-between  max-w-[95%] sm:max-w-[75%] mx-auto ">
                     {
                         statsItems.map((item) => (
                             <div className="text-center" key={item.id}>

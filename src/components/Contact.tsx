@@ -3,23 +3,23 @@ import { RiGithubFill, RiLinkedinBoxFill, RiStackOverflowFill, RiTwitterXFill } 
 export const Contact = () => {
     return (
 
-        <section className="my-5">
+        <section id="contact" className="my-15   ">
 
             <div className="container">
-                <div className="flex  justify-between">
+                <div className="flex gap-5  flex-col sm:flex-row justify-between">
                     {/* get in touch  */}
-                    <div className="w-[45%]">
-                        <h3>Get In Tech</h3>
-                        <p>
+                    <div className="sm:w-[45%] w-full ">
+                        <h3 className="font-sans font-bold text-xl">Get In Tech</h3>
+                        <p className="my-5">
                             Have a project in mind or just want to say hello? Feel free to reach out and let's create something amazing together.
 
                         </p>
 
                         <ul className="flex items-center gap-2">
-                            <li><a href="http://" target="_blank" rel="noopener noreferrer"><RiGithubFill /></a></li>
-                            <li><a href="http://" target="_blank" rel="noopener noreferrer"><RiLinkedinBoxFill /></a></li>
-                            <li><a href="http://" target="_blank" rel="noopener noreferrer"></a><RiTwitterXFill /></li>
-                            <li><a href="http://" target="_blank" rel="noopener noreferrer"><RiStackOverflowFill /></a></li>
+                            <li><a  className="hover:text-emerald-600 transition  "   href="http://" target="_blank" rel="noopener noreferrer"><RiGithubFill /></a></li>
+                            <li><a className="hover:text-emerald-600  transition "   href="http://" target="_blank" rel="noopener noreferrer"><RiLinkedinBoxFill /></a></li>
+                            <li><a className="hover:text-emerald-600 transition "  href="http://" target="_blank" rel="noopener noreferrer"><RiTwitterXFill /></a></li>
+                            <li><a className="hover:text-emerald-600 transition " href="http://" target="_blank" rel="noopener noreferrer"><RiStackOverflowFill /></a></li>
                         </ul>
                     </div>
 
@@ -28,7 +28,7 @@ export const Contact = () => {
                     <div className="w-full md:w-[55%]">
                         <form className="space-y-3">
 
-                            <div className="flex flex-col md:flex-row gap-2">
+                            <div className="flex flex-col md:flex-row gap-3">
                                 <div className="w-full">
                                     <label className="sr-only" htmlFor="name">Name</label>
                                     <input
@@ -75,7 +75,7 @@ export const Contact = () => {
 
                             <button
                                 type="submit"
-                                className="w-full rounded border border-emerald-600 bg-emerald-600 py-2 text-sm font-medium text-white
+                                className="w-full active:scale-90 rounded border border-emerald-600 bg-emerald-600 py-2 text-sm font-medium text-white
                  transition hover:bg-emerald-700 active:scale-[0.98]"
                             >
                                 Submit

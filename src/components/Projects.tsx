@@ -3,7 +3,7 @@ import { projectsItems } from "../constants/data"
 
 export const Projects = () => {
     return (
-        <section className='my-12'>
+        <section id="projects" className='my-12'>
             <div className="container">
                 {/* title */}
                 <div className="space-y-4">

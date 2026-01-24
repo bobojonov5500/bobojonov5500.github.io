@@ -10,7 +10,7 @@ export const ToggleTheme = ({ setTheme }: ToggleThemeProps) => {
 
 
     useEffect(() => {
-        const savedTheme = localStorage.getItem('theme') as 'dark' | 'light' 
+        const savedTheme = localStorage.getItem('theme') as 'dark' | 'light'
         const dark = savedTheme === 'dark'
         setisDark(dark)
         document.documentElement.classList.toggle('dark', dark)
@@ -29,7 +29,7 @@ export const ToggleTheme = ({ setTheme }: ToggleThemeProps) => {
     return (
         <div className='flex items-center'>
             <button onClick={handleChangeTheme} className='cursor-pointer' >
-                {!isDark ? <RiMoonLine className='' /> : <RiSunLine />}
+                {!isDark ? <RiMoonLine className='' /> : <RiSunLine className='hover:rotate-[67deg] hover:text-amber-300 transition-all duration-300' />}
             </button >
         </div>
     )

@@ -3,7 +3,7 @@ import { Timeline } from "./Timeline"
 
 export const About = () => {
     return (
-        <section className="mt-20">
+        <section id="about" className="mt-20">
             <div className="container">
                 {/* Title */}
                 <div>
