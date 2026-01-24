@@ -3,7 +3,7 @@ import { statsItems, testimonialsItems } from "../constants/data"
 import { useState } from "react"
 
 export const Feedback = () => {
-    const [rating, setRating] = useState(0)
+    const [rating, setRating] = useState<number>(0)
 
     // Catch Rating value
     const handleRating = (rate: number) => {
@@ -44,6 +44,7 @@ export const Feedback = () => {
                                             onPointerEnter={onPointerEnter}
                                             onPointerLeave={onPointerLeave}
                                             onPointerMove={onPointerMove}
+                                            initialValue={rating}
                                         /* Available Props */
                                         />
                                     </div>
