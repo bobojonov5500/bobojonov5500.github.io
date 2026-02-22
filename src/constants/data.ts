@@ -10,7 +10,9 @@ import {
     RiMailFill,
     RiTelegramFill
 } from "@remixicon/react";
+import type { ComponentType } from "react";
 
+type IconComponent = ComponentType;
 import icon1 from '../assets/images/icon-1.svg'
 import icon2 from '../assets/images/icon-2.svg'
 import icon3 from '../assets/images/icon-3.svg'
@@ -31,7 +33,7 @@ import icon17 from '../assets/images/icon-17.svg'
 
 type socialLink = {
     id: number
-    icon: any
+    icon: IconComponent
     link: string
 }
 
@@ -87,7 +89,7 @@ type HeroItem = {
     id: number
     subtitle: string
     text: string
-    icon: any
+    icon: IconComponent
 }
 export const heroItems: HeroItem[] = [
     {
@@ -113,7 +115,7 @@ export const heroItems: HeroItem[] = [
 
 type HeroBtn = {
     id: number
-    icon: any
+    icon: IconComponent
     label: string
     link: string
 }
